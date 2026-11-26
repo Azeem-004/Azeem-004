@@ -13,7 +13,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Education:** MCA in Artificial Intelligence (2026–2028) | BCA in Artificial Intelligence (2023–2026) — **Invertis University**
+- 🎓 **Education:** MCA (2026–2028) | BCA in Artificial Intelligence (2023–2026) — **Invertis University**
 - 💼 **Experience:** 
   - **Data Analyst Trainee** at **Ethical Learner** (Sep 2026 – Present | Full-time, On-site)
   - **Data Analyst Intern** at **Extion Infotech** (Feb 2026 – May 2026 | Remote, Uttar Pradesh)
